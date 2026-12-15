@@ -1,0 +1,1 @@
+(function(){var el=document.getElementById('ffa-loader-test');var msg='Loader test OK - v1';if(el){el.textContent=msg;el.style.cssText='font:600 20px Arial;padding:16px;background:#e8f4ff;color:#0b3d91;border-radius:8px;';}else{var d=document.createElement('div');d.textContent=msg+' (no target div)';document.body.appendChild(d);}console.log(msg);})();
